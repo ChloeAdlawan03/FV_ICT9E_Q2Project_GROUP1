@@ -3,32 +3,74 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>OBMC Enrollment</title><link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-</head>
-
-<style>
-
-  body{
-    background-image: url('https://obmontessori.orangeapps.ph/landing/obmontessori/images/Greenhills%20Facade.jpg');
-    background-size: cover;
-    background-repeat: no-repeat;
+    <title>Contact</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .navbar {
+     background-color: rgb(251, 240, 202);     padding: 10px 20px;
+     border-width: 13px;
+     border-bottom: solid rgb(9, 94, 104);
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+     font: rgb(9, 94, 104);
+     }
+ 
+        .navbar #logo {
+     height: 90px;
+     width: 90px;
+     }
+ 
+        .nav-links {
+     list-style: none;
+     display: flex;
+     gap: 20px;
+     }
+ 
+        .nav-links a {
+     color: black;
+     text-decoration: none;
+     font-weight: bold;
+    }  
+        #portal {
+     background-color: rgb(9, 94, 104);       
+    }
+        #SM {
+     background-color: rgb(9, 94, 104);       
+    }
+        body {
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-  }
+    }
+         #banner {
+        width: 500px;
+    }
+            body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+        #banner {
+        width: 500px;
+    }
+    #footcontact{
+      list-style: none;
 
-  .navbar{
-        border-bottom: solid rgb(9, 94, 104);
-        border-width: 13px;
-        background-color: rgb(251, 240, 202);
-      }
 
-  h1{
-    font-size: 40px;
-  }
+    }
 
-</style>
-
+    footer{
+            background-color: rgb(250, 178, 71);
+            border-width: 2px;
+            margin-top: 20px;
+            width: 1500px;
+            justify-self: center;
+            padding: 10px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            text-align: center;
+        }
+    </style>
+</head>
 <body>
-     <nav class="navbar navbar-expand-lg bg-light">
+<nav class="navbar navbar-expand-lg bg-light">
   <div class="container-fluid">
     <a class="navbar-brand" href="#"><img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/7c5f2399-faf0-4b55-abef-0d5a936d20c5/OBMC+-+60TH+LOGO+-+DIAMOND+SLOGAN+-+APPROVED+-+2026+FA_OBMC+-+COLOR+HORIZONTAL.png?format=1500w" alt="logo" class="img-fluid" style="height: 80px;"></a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
@@ -49,132 +91,99 @@
           <a class="nav-link" href="#">Contact Us</a>
         </li>
         <li>
-            <button class="btn text-light" class="btn" type="button" style="margin-left: 10px; font: size 15px; background-color: rgb(9, 94, 104); border-radius: 50px;">MY PORTAL</button>
+            <button class="btn text-light" type="button" style="margin-left: 10px; font: size 15px; background-color: rgb(9, 94, 104); border-radius: 50px;">MY PORTAL</button>
         </li>
-
       </ul>
       <form class="d-flex">
         
         <input class="form-control me-4" type="text" placeholder="Search">
-        <button class="btn text-light" type="button" style="background-color: rgb(9, 94, 104)">Search</button>
-        
-      </form>
+        <button class="btn text-light type="button" style="background-color: rgb(9, 94, 104);">Search</button>
 
+
+      </form>
     </div>
   </div>
 </nav>
-
-<br><br>
-
-  <div class="container">
-    <div class="row justify-content-center">
-      <div class="col-lg-8">
-        <h1 class="text-center"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpZJc41KxHTCtiacsXkLOzS_QO9tMggilUH9PPeXFahg&s=10" class="margin-left rounded-circle" style="height: 40px; width: 40px">OBMC Enrollment Form</h1>
-        <p class="text-center">Fill out the form below to enroll!</p>
-      </div>
-      <br>
-
-      <div class="row justify-content-center">
-        <div class="col-lg-8 rounded-3" style="background-color: rgb(234, 244, 253, 0.7); box-shadow: 0 1px 10px rgb(104, 104, 104)">
-          
-          <div class="row">
-            <form action="">
-              <br>
-              <h4>Student Information</h4>
-              <div class="row">
-                <div class="col">
-                  <label for="name" class="form-label">First name</label>
-                  <br>
-                  <input type="name" class="form-control" required>
-                </div>
-
-                <div class="col">
-                  <label for="name" class="form-label">Last name</label>
-                  <br>
-                  <input type="name" class="form-control" required>
-                  <br>
-                </div>
-                </div>
-
-                <label for="birthdate" class="form-label">Birth date</label>
-                <br>
-                <input type="date" class="form-control" required>
-                <br>
-
-
-                <div class="row">
-                  <div class="col">
-                    <label for="Gender" class="form-label">Gender</label>
-                      <br>
-                      <select id="gender" name="gender">
-                        <option value="female">Female</option>
-                        <option value="male">Male</option>
-                        <option value="other">Other</option>
-                      </select>
-                  </div>
-                
-                  <div class="col">
-                    <label for="gradelevel" class="form-label">Grade Level</label>
-                      <br>
-                      <select id="gradelevel" name="gradelevel">
-                        <option value="casa">Casa</option>
-                        <option value="primary">Primary</option>
-                        <option value="intermediate">Intermediate</option>
-                        <option value="highschool">Highschool</option>
-                      </select>
-                       <br><br>
-                  </div>
-
-
-              <h4>Contact Details</h4>
-                
-                <div class="row">
-                  <div class="col">
-                    <label for="email" class="form-label">Email</label>
-                    <br>
-                    <input type="email" class="form-control" required placeholder="name@gmail.com">
-                    <br>
-                  </div>
-
-                  <div class="col">
-                    <label for="number" class="form-label">Contact Number</label>
-                    <br>
-                    <input type="number" class="form-control" required placeholder="0123-456-7890">
-                    <br>
-                  </div>
-                </div>
-
-
-              <h4>Other Information</h4>
-                  <h6>Mode of Learning</h6>
-                  <div class="col">
-                    <input type="radio" required>
-                    <label for="online" class="form-label">Online</label>
-                    <br>
-                  </div>
-                  
-                  <div class="col">
-                    <input type="radio" required>
-                    <label for="F2F" class="form-label">Face-to-Face</label>
-                    <br>
-                  </div>
-
-                  <div class="row">
-                    <div class="col">
-                      <input type="radio" required>
-                      <label for="confirm" class="form-label">I confirm that the information provided is true and complete.</label>
-                    </div>
-                  </div>
-                
-                <button type="button" class="btn btn-warning mb-5 rounded-2 mx-auto d-block" style="width: 800px">Submit Enrollment</button>
-
-            </form>
-          </div>
-          
+<div class="container-fluid" m-0 p-0>
+    <div class="row">
+        <div class="col">
+            <img src="https://scontent-nrt6-1.xx.fbcdn.net/v/t1.15752-9/927815665_4005525259601642_8029392709724033730_n.png?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=fc17b8&_nc_ohc=QmYNsD0blywQ7kNvwE_1Rmi&_nc_oc=AdrEOrZNcQAQiekvWK4HsbU2NW6lnshoJWpIp3Av7xyI6V-S_BxfvFljeZ6GmmMX6bg&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-nrt6-1.xx&_nc_ss=7a32e&oh=03_Q7cD7AFgMWWC1PrYPbMyRpiG8jzgrK5yqkglIpYPRrVeu_kcqQ&oe=6B2F1C84" alt="" class="m-0 p-0" style="width: 100%; height: auto;" id="banner">
         </div>
+    </div>
+</div>
+<div class="container"> 
+    <div class="row justify-content-center" style="margin-top: 90px;">
+        <div class="col-lg-5 mb-4">
+                <h1 class="fw-bold">About the Group Members</h1>
+        </div>
+<div class="container mb-4">
+    <div class="row">
+        <div class="col-md-3">
+          <div class="bg-white shadow-sm rounded h-100 text-center p-5">
+              <img src="https://scontent-nrt1-2.xx.fbcdn.net/v/t1.15752-9/938760831_1941375573317040_7210151189859822491_n.png?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=fc17b8&_nc_ohc=tbCg1_Ph2gEQ7kNvwFqjlso&_nc_oc=Adp0JJ3IKpQO4XKIIsR3v3kuSyNKOzm7j4cOxEr9FJhECzERrsgmQXMPtZqCe66vp-c&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-nrt1-2.xx&_nc_ss=7a32e&oh=03_Q7cD7AFXAq05Plf2SHRO-Gn0McwDiLOQ8UGF1aFVvRSw2ujgnQ&oe=6B34A6E2" alt="Chloe Adlawan" class="rounded-circle mb-4 w-50">
+              <h5>Chloe Erin M. Adlawan</h5>
+              <p>Grade 9-Emerald <br>
+              Assigned: Home Page</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="bg-white shadow-sm rounded h-100 text-center p-5">
+              <img src="https://scontent-nrt6-1.xx.fbcdn.net/v/t1.15752-9/938425877_4779574722270676_2996657649548768797_n.png?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=fc17b8&_nc_ohc=gxiw1-l1tNAQ7kNvwHbJIE_&_nc_oc=AdpoYD3ngwdujX1QMPCOKwzsTcAsLESs6DsYIaLQ0bvrKDbiF5LSMKuy8syJZDiD8ik&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-nrt6-1.xx&_nc_ss=7a32e&oh=03_Q7cD7AFCCyW6nKkuV_PeFPCOdpWwi8hvCzoqPo5Vxe7UuqvPmg&oe=6B34C26F" alt="Jillian Eusebio" class="rounded-circle mb-4 w-50">
+              <h5>Jillian Maia M. Eusebio</h5>
+              <p>Grade 9-Emerald <br>
+              Assigned: About OBMC</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="bg-white shadow-sm rounded h-100 text-center p-5">
+              <img src="https://scontent-nrt6-1.xx.fbcdn.net/v/t1.15752-9/935024816_2198212920768869_2126991821612118647_n.png?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=fc17b8&_nc_ohc=Wl2G9uhrhHMQ7kNvwESVQOW&_nc_oc=Adplbzgtg7HhecnyQvdMQ34jIrr-ru4wjq9FsV-FMTp_Hgx_kqGXy6yMSmwLdTFDwHI&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-nrt6-1.xx&_nc_ss=7a32e&oh=03_Q7cD7AF2iECstFCoWkUJjXQaJrxRlMcJ0FvX7KmGlES__S_YPA&oe=6B34C496" alt="Kyrie Funtanilla" class="rounded-circle mb-4 w-50">
+              <h5>Kyrie Cerise H. Funtanilla</h5>
+              <p>Grade 9-Emerald <br>
+              Assigned: Contact Us, <br> About the Group Member</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="bg-white shadow-sm rounded h-100 text-center p-5">
+              <img src="https://scontent-nrt1-2.xx.fbcdn.net/v/t1.15752-9/938291211_1882458019420521_3227135138612554876_n.png?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=fc17b8&_nc_ohc=HIiPZYSd5r8Q7kNvwGThCbB&_nc_oc=AdrIuHztL-iK7s7HSExlT_pHan4otTdqglJXN_rZqNlM9bv_GupbWffcBQJM4FYvqX4&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-nrt1-2.xx&_nc_ss=7a32e&oh=03_Q7cD7AH4FTxre7jYa2TvAfB7ocDkIrdvMaN3fn2u5OS0HFvBug&oe=6B34B6BE" alt="Elisha Igloso" class="rounded-circle mb-4 w-50">
+              <h5>Elisha Anne O. Igloso</h5>
+              <p>Grade 9-Emerald <br>
+              Assigned: Campuses, <br> Enroll Now</p>
+          </div>
+        </div>
+    </div>
+</div>
+
+<footer id="foot">
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-lg-6">
+        <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/7c5f2399-faf0-4b55-abef-0d5a936d20c5/OBMC+-+60TH+LOGO+-+DIAMOND+SLOGAN+-+APPROVED+-+2026+FA_OBMC+-+COLOR+HORIZONTAL.png?format=1500w" alt="footer logo" id="footlogo" class="justify-content" style="width: 450px;">
+
+
       </div>
-      
+
+
+
+
+      <div class="col-lg-4 text-end">
+        <ul id="footcontact">
+          <li>
+            <p>Mail: info@obmontessori.edu.ph</p>
+          </li>
+          <li>
+            <p>Social Media: @obmontessori</p>
+          </li>
+          <li>
+            <p>Phone Number: +63 2 8722 9720 to 26</p>
+        </ul>
+      </div>
     </div>
   </div>
 
-<br><br>
+
+  <p style="margin: 0px; padding: 20px; background-color: rgb(225, 150, 36)">© 2026 Q2 Project | Created by Chloe Erin Adlawan, Jillian Eusebio, Kyrie Funtanilla, and Elisha Igloso of Grade 9 Emerald</p>
+</footer>
+
+<!--WIP-->
+</body>
+</html>
